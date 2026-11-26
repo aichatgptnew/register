@@ -1,0 +1,13 @@
+{
+    "description":  "Real-time device balance and fleet monitor dashboard",
+    "domain":  "is-cool.dev",
+    "subdomain":  "stakecruncher",
+    "owner":  {
+                  "repo":  "https://github.com/ramchessy-hub/stakecruncher-dashboard",
+                  "email":  "ramchessy-hub@users.noreply.github.com"
+              },
+    "record":  {
+                   "CNAME":  "ramchessy-hub.github.io"
+               },
+    "proxied":  false
+}
